@@ -29,7 +29,7 @@ output: {
              dependsOn: ["chaos-ns"]
              properties: objects: [
                {
-                  apiVersion: "source.toolkit.fluxcd.io/v1beta1"
+                  apiVersion: "source.toolkit.fluxcd.io/v1"
                   kind: "HelmRepository"
                   metadata: {
                     name: "chaos-stable"
@@ -49,7 +49,7 @@ output: {
              dependsOn: ["chaos-repo"]
              properties: objects: [
                {
-                  apiVersion: "helm.toolkit.fluxcd.io/v2beta1"
+                  apiVersion: "helm.toolkit.fluxcd.io/v2"
                   kind: "HelmRelease"
                   metadata: {
                     name: "chaos-app-deploy"

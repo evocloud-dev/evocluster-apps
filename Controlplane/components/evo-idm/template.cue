@@ -29,7 +29,7 @@ output: {
              dependsOn: ["idm-ns"]
              properties: objects: [
                {
-                  apiVersion: "source.toolkit.fluxcd.io/v1beta1"
+                  apiVersion: "source.toolkit.fluxcd.io/v1"
                   kind: "HelmRepository"
                   metadata: {
                     name: "keycloak-stable"
@@ -49,7 +49,7 @@ output: {
              dependsOn: ["idm-repo"]
              properties: objects: [
                {
-                  apiVersion: "helm.toolkit.fluxcd.io/v2beta1"
+                  apiVersion: "helm.toolkit.fluxcd.io/v2"
                   kind: "HelmRelease"
                   metadata: {
                     name: "keycloak-app-deploy"

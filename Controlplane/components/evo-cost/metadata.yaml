@@ -2,7 +2,7 @@ name: evo-cost
 version: 2.12.0
 description: Evo-Cost Capability Provider powered by OpenCost.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/opencost/horizontal/color/opencost-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

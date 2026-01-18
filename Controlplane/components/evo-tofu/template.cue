@@ -10,14 +10,13 @@ output: {
 	}
 	spec: {
         components: [
-          //first component: tofu-repo helm repository object
+          //component: tofu-repo helm repository object
           {
              type: "k8s-objects"
              name: "tofu-repo"
-             dependsOn: ["tofu-ns"]
              properties: objects: [
                {
-                  apiVersion: "source.toolkit.fluxcd.io/v1beta1"
+                  apiVersion: "source.toolkit.fluxcd.io/v1"
                   kind: "HelmRepository"
                   metadata: {
                     name: "tofu-controller-stable"
@@ -37,7 +36,7 @@ output: {
              dependsOn: ["tofu-repo"]
              properties: objects: [
                {
-                  apiVersion: "helm.toolkit.fluxcd.io/v2beta1"
+                  apiVersion: "helm.toolkit.fluxcd.io/v2"
                   kind: "HelmRelease"
                   metadata: {
                     name: "tofu-provider"
@@ -51,7 +50,7 @@ output: {
                     			kind: "HelmRepository"
                     			name: "tofu-controller-stable"
                     		}
-                    		version: "0.16.0-rc.5"
+                    		version: "0.16.0-rc.7"
                     	}
                     }
                     interval: "15m0s"
@@ -83,11 +82,11 @@ output: {
                     		}
                     	}
                     	image: {
-                    		tag: "v0.16.0-rc.5"
+                    		tag: "v0.16.0-rc.7"
                     	}
                     	runner: {
                     		image: {
-                    			tag: "v0.16.0-rc.5"
+                    			tag: "v0.16.0-rc.7"
                     		}
                     		grpc: {
                     			maxMessageSize: 30

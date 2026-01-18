@@ -2,7 +2,7 @@ name: evo-certman
 version: 1.17.1
 description: Evo-Certman Capability Provider powered by Cert-Manager.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/cert-manager/icon/color/cert-manager-icon-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

@@ -2,7 +2,7 @@ name: evo-postgres-cluster
 version: 0.3.1
 description: Evo-Postgres-Cluster is a Capability Provider powered by CloudNativePG.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/cloudnativepg/horizontal/color/cloudnativepg-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

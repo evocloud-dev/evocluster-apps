@@ -2,7 +2,7 @@ name: evo-cnpg-operator
 version: 1.25
 description: Evo-CNPG-Operator is a Capability Provider powered by CloudNativePG.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/cloudnativepg/horizontal/color/cloudnativepg-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

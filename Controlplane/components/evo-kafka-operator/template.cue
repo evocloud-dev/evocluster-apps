@@ -30,7 +30,7 @@ output: {
              dependsOn: ["kafka-operator-ns"]
              properties: objects: [
                {
-                  apiVersion: "source.toolkit.fluxcd.io/v1beta1"
+                  apiVersion: "source.toolkit.fluxcd.io/v1"
                   kind: "HelmRepository"
                   metadata: {
                     name: "strimzi-stable"
@@ -50,7 +50,7 @@ output: {
              dependsOn: ["kafka-operator-repo"]
              properties: objects: [
                {
-                  apiVersion: "helm.toolkit.fluxcd.io/v2beta1"
+                  apiVersion: "helm.toolkit.fluxcd.io/v2"
                   kind: "HelmRelease"
                   metadata: {
                     name: "strimzi-operator-deploy"

@@ -2,7 +2,7 @@ name: evo-tofu
 version: 0.16.0-rc.5
 description: EvoTofu Capability Provider powered by OpenTofu.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/opentofu/horizontal/color/opentofu-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

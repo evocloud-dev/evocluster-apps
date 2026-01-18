@@ -2,7 +2,7 @@ name: evo-olapdb
 version: 0.24
 description: Evo-OlapDB is a Capability Provider powered by Clickhouse.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/clickhouse/horizontal/color/strimzi-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

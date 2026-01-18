@@ -2,7 +2,7 @@ name: evo-headlamp
 version: 0.30.0
 description: Evo-Headlamp Capability Provider powered by Headlamp.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/headlamp/horizontal/color/headlamp-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

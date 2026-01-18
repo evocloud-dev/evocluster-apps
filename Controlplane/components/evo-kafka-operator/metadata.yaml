@@ -2,7 +2,7 @@ name: evo-kafka-operator
 version: 0.45
 description: Evo-Kafka-Operator is a Capability Provider powered by Strimzi.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/strimzi/horizontal/color/strimzi-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

@@ -2,7 +2,7 @@ name: evo-multitenant
 version: 0.7
 description: Evo-Multitenant is a Capability Provider powered by Capsule.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/capsule/horizontal/color/capsule-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

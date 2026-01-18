@@ -2,7 +2,7 @@ name: evo-harbor
 version: 2.12.0
 description: Evo-Harbor Capability Provider powered by Harbor.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/harbor/horizontal/color/harbor-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud
