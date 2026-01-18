@@ -2,7 +2,7 @@ name: evo-azure-iaas
 version: 0.1.0
 description: EvoCloud controlplane provider for deploying and managing Azure resources with Crossplane.
 icon: https://www.svglink.dev
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

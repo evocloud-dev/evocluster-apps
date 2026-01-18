@@ -2,7 +2,7 @@ name: evo-kubereboot
 version: 1.17
 description: Evo-Kubereboot is an addon for safely cordonning, rebooting, and uncordonning Kubernetes Nodes.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/kured/horizontal/color/kured-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

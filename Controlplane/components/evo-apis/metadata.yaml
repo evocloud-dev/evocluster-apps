@@ -2,7 +2,7 @@ name: evo-apis
 version: 1.15.4
 description: Evo-APIs Capability Provider powered by Dapr.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/dapr/horizontal/color/dapr-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

@@ -30,7 +30,7 @@ output: {
              dependsOn: ["gitops-ns"]
              properties: objects: [
                {
-                  apiVersion: "source.toolkit.fluxcd.io/v1beta1"
+                  apiVersion: "source.toolkit.fluxcd.io/v1"
                   kind: "HelmRepository"
                   metadata: {
                     name: "argocd-stable"
@@ -50,7 +50,7 @@ output: {
              dependsOn: ["gitops-repo"]
              properties: objects: [
                {
-                  apiVersion: "helm.toolkit.fluxcd.io/v2beta1"
+                  apiVersion: "helm.toolkit.fluxcd.io/v2"
                   kind: "HelmRelease"
                   metadata: {
                     name: "argocd-deploy"

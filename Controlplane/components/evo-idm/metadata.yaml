@@ -2,7 +2,7 @@ name: evo-idm
 version: 24.4
 description: Evo-IdM Capability Provider powered by Keycloak.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/keycloak/horizontal/color/keycloak-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

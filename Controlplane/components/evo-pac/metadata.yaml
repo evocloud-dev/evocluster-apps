@@ -2,7 +2,7 @@ name: evo-pac
 version: 1.13
 description: Evo-Policy-as-Code powered by Kyverno.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/kyverno/horizontal/color/kyverno-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud

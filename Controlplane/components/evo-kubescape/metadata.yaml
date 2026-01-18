@@ -2,7 +2,7 @@ name: evo-kubescape
 version: 1.26
 description: Evo-Kubescape is a Capability Provider powered by Kubescape.
 icon: https://raw.githubusercontent.com/cncf/artwork/master/projects/kubescape/horizontal/color/kubescape-horizontal-color.png
-url: https://evocloud.dev/
+url: https://www.evocloud.dev/
 
 tags:
   - EvoCloud
